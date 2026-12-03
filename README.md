@@ -1,3 +1,7 @@
+# Teedy 文档管理系统
+学号：242210709212　　小组：ZXY-ZYY
+实验三：需求分析与项目看板（GitHub 平台）
+
 <h3 align="center">
   <img src="https://teedy.io/img/github-title.png" alt="Teedy" width=500 />
 </h3>
